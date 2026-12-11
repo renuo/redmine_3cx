@@ -6,7 +6,7 @@ group :development, :test do
     gem "factory_bot", "< 6.4.5"
     gem "brakeman"
   else
-    gem "factory_bot"
+    gem "factory_bot", "< 6.7" # 6.7 requires Rails 7+, Redmine 5 runs on Rails 6.1
     gem "brakeman", "~> 6.1"
   end
   gem "rails-controller-testing"

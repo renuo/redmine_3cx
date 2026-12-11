@@ -13,7 +13,7 @@ function cleanup {
 trap cleanup EXIT
 
 cd $PLUGIN_DIR
-BUNDLE_GEMFILE=PluginGemfile bundle install -j 4
+BUNDLE_GEMFILE=PluginGemfile bundle install
 
 cd $REDMINE_DIR
 cp -n config/database.yml.example config/database.yml
